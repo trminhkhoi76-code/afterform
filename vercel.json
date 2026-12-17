@@ -11,5 +11,17 @@
       "main": true,
       "**": false
     }
+  },
+  "redirects": [
+    {
+      "source": "/mieruca-test/old-page/",
+      "destination": "/mieruca-test/new-page.html",
+      "statusCode": 301
+    }
+  ],
+  "functions": {
+    "api/slow.js": {
+      "maxDuration": 60
+    }
   }
 }
